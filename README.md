@@ -47,6 +47,8 @@ Text lines are matched to the bottom-most horizontal bands of the image, in read
 | `--fit` | `auto` (default), `caps` or `bounds`. ALL-CAPS lines are sized by cap height; lines with lowercase letters by ascender-to-descender height. |
 | `--color` | Override the detected color(s) with one color. |
 | `--smooth` | Blur before tracing, in source px (default 0.6). Raise to 1.0–1.5 for jagged, non-antialiased sources. |
+| `--scale` | Upscale factor before tracing (default 12). Lower values give a smaller file with coarser curves (the example above: 32 KB at 12, 18 KB at 4). |
+| `--pad` | Space around the artwork in the viewBox, in source px (default 10). |
 | `--preview` | Render a PNG preview on white. |
 | `--fixed-size` | Keep width/height attributes (default: responsive, viewBox only). |
 
